@@ -1,0 +1,17 @@
+name: Build PS4 Music Player
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Show project files
+        run: |
+          echo "GTA V Music Player project"
+          find . -maxdepth 3 -type f
