@@ -1,0 +1,17 @@
+name: Build GTA V Music Player
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check project
+        run: |
+          echo "GTA V Music Player project"
+          echo "Repository loaded successfully"
+          find . -maxdepth 4 -type f
